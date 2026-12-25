@@ -93,6 +93,7 @@ Packs with many skills, agents and commands in one install.
 - [marketingskills](https://github.com/coreyhaines31/marketingskills) - Marketing skills for CRO, copywriting, SEO and analytics.
 - [claude-seo](https://github.com/AgriciDaniel/claude-seo) - SEO skill with sub-skills and sub-agents for technical SEO and content.
 - [ai-marketing-claude](https://github.com/zubair-trabzada/ai-marketing-claude) - Marketing suite of skills with parallel subagents.
+- [leadsets-skills](https://github.com/leadsets/leadsets-skills) - Open-source B2B go-to-market skills for prospecting, contact and company enrichment, work email verification, and hiring signals via Leadsets MCP.
 - [itr-prep-skill](https://github.com/NidheeshJain/itr-prep-skill) - Prepares Indian income tax returns from Form 16, AIS and 26AS.
 
 **[Back to top](#contents)**
