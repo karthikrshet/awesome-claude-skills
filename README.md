@@ -122,6 +122,7 @@ Official skills from product companies.
 - [obsidian-skills](https://github.com/obsidianmd/obsidian-skills) - Teach your agent Obsidian, Markdown, Bases and JSON Canvas.
 - [skills](https://github.com/langfuse/skills) - Skills for Langfuse tracing, prompts and evaluation.
 - [agent-skills](https://github.com/cashfree/agent-skills) - Cashfree payments skills for agents.
+- [mary4beauty-skills](https://github.com/Mary4Beauty/mary4beauty-skills) - Checks public salon pages for treatments, prices, first-visit information, and booking links in a web-capable coding assistant.
 
 **[Back to top](#contents)**
 
