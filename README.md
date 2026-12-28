@@ -104,6 +104,7 @@ Packs with many skills, agents and commands in one install.
 - [academic-research-skills](https://github.com/Imbad0202/academic-research-skills) - Research, write, review and revise academic work.
 - [AI-Research-SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs) - Skills for AI research and engineering.
 - [Auto-claude-code-research-in-sleep](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep) - Markdown-only skills for autonomous overnight research.
+- [healthvietnam.com](https://github.com/healthvietnam/healthvietnam.com) - Clinical reference skills, 60 local-first medical calculators, 52 health quizzes, and a read-only MCP server (educational use only, Zero-PHI).
 
 **[Back to top](#contents)**
 
