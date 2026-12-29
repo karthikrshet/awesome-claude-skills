@@ -123,6 +123,7 @@ Official skills from product companies.
 - [skills](https://github.com/langfuse/skills) - Skills for Langfuse tracing, prompts and evaluation.
 - [agent-skills](https://github.com/cashfree/agent-skills) - Cashfree payments skills for agents.
 - [mary4beauty-skills](https://github.com/Mary4Beauty/mary4beauty-skills) - Checks public salon pages for treatments, prices, first-visit information, and booking links in a web-capable coding assistant.
+- [healthvietnam.com](https://github.com/healthvietnam/healthvietnam.com) - Five installable clinical calculator, lab interpretation, Asia-Pacific nutrition, maternal wellness, and Vietnam healthcare navigation skills paired with a zero-auth remote MCP server.
 
 **[Back to top](#contents)**
 
