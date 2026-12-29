@@ -74,6 +74,7 @@ Packs with many skills, agents and commands in one install.
 - [diagram-design](https://github.com/cathrynlavery/diagram-design) - Editorial diagram design for Claude Code and other agents.
 - [stitch-skills](https://github.com/google-labs-code/stitch-skills) - Agent skills for the Stitch MCP server.
 - [awesome-design-skills](https://github.com/bergside/awesome-design-skills) - List of DESIGN.md and SKILL.md design skill files.
+- [claude-motion-mcp-starter](https://github.com/tengbot/claude-motion-mcp-starter) - MIT skill and MCP starter for planning 60fps HTML-to-MP4 motion graphics and launch videos.
 
 **[Back to top](#contents)**
 
