@@ -6,7 +6,7 @@
 
 Skills are folders of instructions (a SKILL.md plus optional scripts) that teach Claude and other agents how to do a specific job well. Most follow the open Agent Skills format, so they also work in Codex, Cursor, Gemini CLI and other agents. This list groups the most useful open-source skills by what they help you do.
 
-**71 hand-picked projects**, reviewed and updated every week. If this list saves you time, star it so other developers can find it too.
+**73 hand-picked projects**, reviewed and updated every week. If this list saves you time, star it so other developers can find it too.
 
 ## Contents
 
@@ -179,7 +179,7 @@ Other curated lists from the same maintainer:
 
 ## Contributing
 
-Know a project that belongs here? Pull requests are welcome. Read the [contributing guide](CONTRIBUTING.md) first, then add one line in the right section.
+Know a project that belongs here? Pull requests are welcome. Star this repository first, read the [contributing guide](CONTRIBUTING.md), then add one line in the right section.
 
 Found a broken link or an archived project? [Open an issue](https://github.com/karthikrshet/awesome-claude-skills/issues/new/choose).
 
