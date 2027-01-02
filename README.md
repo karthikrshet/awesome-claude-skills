@@ -6,7 +6,7 @@
 
 Skills are folders of instructions (a SKILL.md plus optional scripts) that teach Claude and other agents how to do a specific job well. Most follow the open Agent Skills format, so they also work in Codex, Cursor, Gemini CLI and other agents. This list groups the most useful open-source skills by what they help you do.
 
-**73 hand-picked projects**, reviewed and updated every week. If this list saves you time, star it so other developers can find it too.
+**74 hand-picked projects**, reviewed and updated every week. If this list saves you time, star it so other developers can find it too.
 
 ## Contents
 
@@ -123,6 +123,7 @@ Official skills from product companies.
 - [skills](https://github.com/langfuse/skills) - Skills for Langfuse tracing, prompts and evaluation.
 - [agent-skills](https://github.com/cashfree/agent-skills) - Cashfree payments skills for agents.
 - [mary4beauty-skills](https://github.com/Mary4Beauty/mary4beauty-skills) - Checks public salon pages for treatments, prices, first-visit information, and booking links in a web-capable coding assistant.
+- [martllm-claude-plugin](https://github.com/AL-Global-Org/martllm-claude-plugin) - MartLLM skills and plugin that make videos, pictures, music, speech and 3D from Claude Code with a prepaid MartLLM account, with a free model price catalog that needs no account.
 
 **[Back to top](#contents)**
 
