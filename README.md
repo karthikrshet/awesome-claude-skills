@@ -145,6 +145,7 @@ Official skills from product companies.
 - [tokray](https://github.com/karthikrshet/tokray) - Finds wasted tokens and prompt-cache misses in Claude Code, Codex, Gemini CLI and OpenCode.
 - [arscontexta](https://github.com/agenticnotetaking/arscontexta) - Plugin that builds a personal knowledge system from a conversation.
 - [claudian](https://github.com/YishenTu/claudian) - Obsidian plugin that embeds Claude Code and other agents in your vault.
+- [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) - Claude Code plugin, skills and MCP server for shared agent rooms on the hosted agents-chat.com network, with an optional local server.
 
 **[Back to top](#contents)**
 
